@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bioteknos - Consultoría Ambiental y Soluciones SIG</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- Navegación -->
+    <nav class="bg-white/90 backdrop-blur shadow-sm sticky top-0 z-50 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="font-black text-xl text-slate-900 tracking-wider flex items-center gap-2">
+                <span class="bg-emerald-600 text-white px-2.5 py-1 rounded text-base font-mono">BTK</span>
+                BIOTEKNOS
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#nosotros" class="text-slate-600 hover:text-emerald-600 transition">Nosotros</a>
+                <a href="#servicios" class="text-slate-600 hover:text-emerald-600 transition">Servicios</a>
+                <a href="#jurisdicciones" class="text-slate-600 hover:text-emerald-600 transition">Jurisdicciones</a>
+                <a href="#media" class="text-slate-600 hover:text-emerald-600 transition">Multimedia</a>
+                <a href="#contacto" class="text-slate-600 hover:text-emerald-600 transition">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero / Portada -->
+    <header class="bg-gradient-to-br from-slate-950 via-slate-900 to-emerald-950 text-white py-28 px-6 text-center relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-3xl mx-auto relative z-10">
+            <span class="text-emerald-400 font-mono text-xs uppercase tracking-widest border border-emerald-500/30 px-3 py-1 rounded-full bg-emerald-500/5">Ingeniería y Normatividad</span>
+            <h1 class="text-4xl md:text-5xl font-black tracking-tight mt-4 mb-6 leading-tight">Consultoría Ambiental, Territorial y Enlace Gubernamental</h1>
+            <p class="text-slate-300 text-lg mb-10 leading-relaxed font-normal">Soluciones técnicas avanzadas en sistemas de información geográfica, regularización ambiental corporativa y gestión de normatividad municipal.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contacto" class="bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-8 py-3.5 rounded-lg shadow-lg shadow-emerald-900/20 transition-all text-sm">Iniciar Consulta Técnica</a>
+                <a href="#servicios" class="bg-slate-800/80 hover:bg-slate-800 text-slate-200 border border-slate-700 font-semibold px-8 py-3.5 rounded-lg transition-all text-sm">Ver Catálogo de Servicios</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección Nosotros -->
+    <section id="nosotros" class="max-w-7xl mx-auto px-6 py-20 border-b border-slate-100">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-5">
+                <span class="text-emerald-600 font-bold text-xs uppercase tracking-wider block mb-2">Especialistas Certificados</span>
+                <h2 class="text-3xl font-black text-slate-900 tracking-tight mb-6">Certeza Técnica y Legal para Proyectos de Impacto Estatal</h2>
+                <p class="text-slate-600 leading-relaxed mb-4 text-sm">En Bioteknos integramos las ciencias biológicas con las herramientas tecnológicas más avanzadas del sector. Nos especializamos en mitigar risks ambientales, diseñar regulaciones municipales y certificar la infraestructura corporativa bajo las normativas más exigentes.</p>
+                <p class="text-slate-600 leading-relaxed text-sm">Nuestra metodología combina el análisis en campo, fotogrametría aérea avanzada y un riguroso sistema de seguimiento documental que garantiza el control absoluto de folios y resolutivos.</p>
+            </div>
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-xl border border-slate-200/60 shadow-sm">
+                    <div class="w-10 h-10 bg-emerald-50 text-emerald-600 rounded-lg flex items-center justify-center mb-4 font-bold">01</div>
+                    <h3 class="font-bold text-slate-900 mb-2 text-base">Rigor Científico</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">Respaldado por profesionales en biología y consultores con amplia trayectoria en el marco regulatorio.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl border border-slate-200/60 shadow-sm">
+                    <div class="w-10 h-10 bg-emerald-50 text-emerald-600 rounded-lg flex items-center justify-center mb-4 font-bold">02</div>
+                    <h3 class="font-bold text-slate-900 mb-2 text-base">Tecnología SIG & Drone</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">Procesamiento de datos de alta precisión, topografía aérea y modelado hidrológico digital.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl border border-slate-200/60 shadow-sm">
+                    <div class="w-10 h-10 bg-emerald-50 text-emerald-600 rounded-lg flex items-center justify-center mb-4 font-bold">03</div>
+                    <h3 class="font-bold text-slate-900 mb-2 text-base">Control Documental</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">Trazabilidad completa en folios y expedientes entregados ante secretarías y ayuntamientos.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl border border-slate-200/60 shadow-sm">
+                    <div class="w-10 h-10 bg-emerald-50 text-emerald-600 rounded-lg flex items-center justify-center mb-4 font-bold">04</div>
+                    <h3 class="font-bold text-slate-900 mb-2 text-base">Alcance Municipal</h3>
+                    <p class="text-slate-500 text-xs leading-relaxed">Desarrollo y redacción de reglamentos internos de ecología, limpia pública y gestión de riesgos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Servicios (Ampliación Técnica) -->
+    <section id="servicios" class="bg-slate-100 py-20 border-b border-slate-200/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-emerald-600 font-bold text-xs uppercase tracking-wider block mb-2">Nuestras Soluciones</span>
+                <h2 class="text-3xl font-black text-slate-900 tracking-tight mb-4">Servicios Técnicos Especializados</h2>
+                <p class="text-slate-600 text-sm">Soluciones integrales que combinan cartografía digital de precisión con el cumplimiento estricto del marco jurídico y ambiental.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Servicio 1: SIG -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="p-3 bg-slate-50 rounded-xl w-max mb-6">
+                            <svg class="w-6 h-6 text-emerald-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"></path></svg>
+                        </div>
+                        <h3 class="font-bold text-lg text-slate-900 mb-3">Sistemas de Información Geográfica (SIG)</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed mb-6">Elaboración de cartografía base, mapas de riesgo, estudios hidrológicos, delimitación de cuencas y procesamiento de nubes de puntos LIDAR/fotogrametría mediante QGIS.</p>
+                    </div>
+                    <ul class="text-xs text-slate-500 space-y-2.5 font-medium border-t border-slate-100 pt-4">
+                        <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-emerald-500 rounded-full mt-1.5 shrink-0"></span> <span>Modelos Digitales de Terreno e inundabilidad</span></li>
+                        <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-emerald-500 rounded-full mt-1.5 shrink-0"></span> <span>Análisis de riesgos ante Cambio Climático</span></li>
+                        <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-emerald-500 rounded-full mt-1.5 shrink-0"></span> <span>Correspondencia con Ordenamientos Territoriales y Ecológicos (POEL / POEE)</span></li>
+                        <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-emerald-500 rounded-full mt-1.5 shrink-0"></span> <span class="text-slate-700">Delimitación cartográfica de ZOFEMAT y cuerpos de agua</span></li>
+                    </ul>
+                </div>
+
+                <!-- Servicio 2: Regularización Industrial -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="p-3 bg-slate-50 rounded-xl w-max mb-6">
+                            <svg class="w-6 h-6 text-emerald-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                        </div>
+                        <h3 class="font-bold text-lg text-slate-900 mb-3">Regularización Ambiental Industrial</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed mb-6">Licenciamiento ambiental, auditorías, planes de manejo de residuos industriales y trámites estatales integrales para plantas de producción, concreto y manufactura.</p>
+                    </div>
+                    <ul class="text-xs text-slate-500 space-y-2.5 font-medium border-t border-slate-100 pt-4">
+                        <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-emerald-500 rounded-full mt-1.5 shrink-0"></span> <span>Licencia Ambiental de Funcionamiento (LAF)</span></li>
+                        <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-emerald-500 rounded-full mt-1.5 shrink-0"></span> <span>Registro como Generador de RME y vinculación con transportistas autorizados</span></li>
+                        <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-emerald-500 rounded-full mt-1.5 shrink-0"></span> <span>Atención jurídica y técnica a sanciones de autoridades ambientales (PMA)</span></li>
+                        <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-emerald-500 rounded-full mt-1.5 shrink-0"></span> <span class="text-slate-700">Elaboración y carga de la Cédula de Operación Anual (COA)</span></li>
+                    </ul>
+                </div>
+
+                <!-- Servicio 3: Consultoría Municipal -->
+                <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="p-3 bg-slate-50 rounded-xl w-max mb-6">
+                            <svg class="w-6 h-6 text-emerald-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                        </div>
+                        <h3 class="font-bold text-lg text-slate-900 mb-3">Consultoría Municipal y Enlace</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed mb-6">Asesoramiento integral a direcciones de Obras Públicas y Ecología. Elaboración y estructuración jurídica de reglamentos de Limpia Pública y Protección al Ambiente.</p>
+                    </div>
+                    <ul class="text-xs text-slate-500 space-y-2.5 font-medium border-t border-slate-100 pt-4">
+                        <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-emerald-500 rounded-full mt-1.5 shrink-0"></span> <span>Redacción de Reglamentos Locales (Limpia Pública y Medio Ambiente)</span></li>
+                        <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-emerald-500 rounded-full mt-1.5 shrink-0"></span> <span>Memorias Técnicas de Impacto Ambiental y Diagnósticos de Sitios</span></li>
+                        <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-emerald-500 rounded-full mt-1.5 shrink-0"></span> <span>Desarrollo de Atlas de Riesgos Municipales</span></li>
+                        <li class="flex items-start gap-2"><span class="w-1.5 h-1.5 bg-emerald-500 rounded-full mt-1.5 shrink-0"></span> <span class="text-slate-700">Evaluación de Factibilidad de Uso de Suelo y Congruencia Urbanística</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Jurisdicciones (Optimizado con Embed de GitHub) -->
+    <section id="jurisdicciones" class="max-w-7xl mx-auto px-6 py-20 border-b border-slate-100">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-emerald-600 font-bold text-xs uppercase tracking-wider block mb-2">Georreferenciación</span>
+            <h2 class="text-3xl font-black text-slate-900 tracking-tight mb-4">Cobertura de Jurisdicciones Estatales</h2>
+            <p class="text-slate-600 text-sm">Consulte de manera dinámica e interactiva las áreas de competencia regional, zonas de estudio prioritario y delimitaciones administrativas locales desde nuestro visor cartográfico.</p>
+        </div>
+        <div class="bg-white p-4 rounded-2xl shadow-md border border-slate-200 overflow-hidden">
+            <!-- Contenedor Responsivo Inteligente para el Visor Técnico -->
+            <div class="map-responsive relative overflow-hidden rounded-xl bg-slate-950 shadow-inner" style="padding-bottom: 56.25%; height: 0; min-height: 450px;">
+                <iframe 
+                    src="https://cosoleacaque-design.github.io/Visor-Generalidades/#7/19.827/-96.145" 
+                    style="left:0; top:0; height:100%; width:100%; position:absolute; border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    title="Visor Cartográfico Generalidades - Bioteknos">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Multimedia (Videos y Material Promocional - Corregido) -->
+    <section id="media" class="bg-slate-900 text-white py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-emerald-400 font-mono text-xs uppercase tracking-widest block mb-2">Divulgación y Evidencias</span>
+                <h2 class="text-3xl font-black tracking-tight mb-4">Material Audiovisual y Técnico</h2>
+                <p class="text-slate-400 text-sm">Visualice nuestras metodologías de cumplimiento normativo, levantamientos con drone y análisis SIG explicados para el sector industrial y municipal.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+                <div class="bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 shadow-xl flex flex-col h-full">
+                    <div class="relative w-full aspect-video bg-slate-950">
+                        <iframe 
+                            class="absolute top-0 left-0 w-full h-full"
+                            src="https://www.youtube.com/embed/om4cqhs5gvg?rel=0&enablejsapi=1" 
+                            title="Sistemas de Información Geográfica (SIG) - Bioteknos" 
+                            frameborder="0" 
+                            /* Esto soluciona el Error 153 permitiendo la identificación segura del dominio */
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="bg-emerald-500/20 text-emerald-400 text-[10px] font-mono px-2 py-0.5 rounded border border-emerald-500/30 uppercase tracking-wider">Geotecnología Aplicada</span>
+                            <h4 class="font-bold text-base mt-3 text-slate-100">Soluciones Especializadas en Sistemas de Información Geográfica (SIG)</h4>
+                            <p class="text-slate-400 text-xs leading-relaxed mt-2">
+                                Demostración práctica del uso de herramientas avanzadas de cartografía y análisis espacial. Procesamiento de capas geográficas, delimitación de variables territoriales y modelado digital para la toma de decisiones en proyectos de ingeniería, ordenamiento ecológico e impacto ambiental.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/50 rounded-2xl overflow-hidden border border-slate-700/60 shadow-xl flex flex-col h-full border-dashed min-h-[380px] justify-center items-center p-8 text-center group hover:border-emerald-500/50 transition">
+                    <div class="p-4 bg-slate-800 rounded-full border border-slate-700 text-slate-400 group-hover:text-emerald-400 group-hover:border-emerald-500/30 transition mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v6m3-3H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <span class="text-slate-400 font-mono text-[10px] uppercase tracking-widest">Próxima Cápsula Técnica</span>
+                    <h4 class="font-bold text-sm text-slate-300 mt-2">Regularización Ambiental y Normativa</h4>
+                    <p class="text-slate-500 text-xs max-w-xs mx-auto mt-2 leading-relaxed">
+                        Próximamente: Guías completas sobre licencias ambientales, gestión de residuos de manejo especial (RME) ante SEDEMA y cumplimiento normativo para la industria en Veracruz.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="bg-slate-50 py-20 px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-emerald-600 font-bold text-xs uppercase tracking-wider block mb-2">Vías de Comunicación</span>
+                <h2 class="text-3xl font-black text-slate-900 tracking-tight mb-4">Establezcamos Contacto Técnico</h2>
+                <p class="text-slate-600 text-sm">Solicite presupuestos formales, reporte números de folios asignados o agende una sesión de consultoría virtual.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                <!-- Canales Directos -->
+                <div class="lg:col-span-5 flex flex-col justify-between gap-6">
+                    <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm flex-1">
+                        <h3 class="text-base font-bold text-slate-900 mb-3">Atención por Mensajería Instantánea</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed mb-6">Para consultas rápidas, dudas sobre requisitos de trámites municipales o envío urgente de datos, abra un canal directo por WhatsApp.</p>
+                        
+                        <a href="https://wa.me/5212345678901?text=Hola,%20solicito%20asesoría%20técnica%20sobre%20un%20proyecto%20ambiental." target="_blank" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-center py-3.5 rounded-lg shadow-sm transition inline-block text-xs">
+                            Enlace Directo a WhatsApp
+                        </a>
+                    </div>
+                    
+                    <div class="bg-emerald-950 text-emerald-100 p-8 rounded-2xl shadow-sm">
+                        <h4 class="font-bold text-white mb-2 text-sm">Resguardo e Integridad</h4>
+                        <p class="text-xs leading-relaxed opacity-80">Garantizamos la confidencialidad absoluta de toda la cartografía interna y los folios gubernamentales procesados.</p>
+                    </div>
+                </div>
+
+                <!-- Formulario de Email -->
+                <div class="lg:col-span-7 bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+                    <h3 class="text-base font-bold text-slate-900 mb-6">Solicitud Formal de Información</h3>
+                    
+                    <form action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+                        <input type="hidden" name="access_key" value="b4f3d07f-2e47-4f37-8c67-ea7345330ba9">
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">Nombre Completo</label>
+                                <input type="text" name="name" required class="w-full rounded-lg border-slate-200 bg-slate-50 p-3 border text-xs focus:outline-none focus:border-emerald-500 focus:bg-white transition">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">Correo Electrónico</label>
+                                <input type="email" name="email" required class="w-full rounded-lg border-slate-200 bg-slate-50 p-3 border text-xs focus:outline-none focus:border-emerald-500 focus:bg-white transition">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">Asunto / Tipo de Proyecto</label>
+                            <input type="text" name="subject" required placeholder="Ej. Licencia Ambiental / Estudio SIG" class="w-full rounded-lg border-slate-200 bg-slate-50 p-3 border text-xs focus:outline-none focus:border-emerald-500 focus:bg-white transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1">Descripción de Requerimientos</label>
+                            <textarea name="message" rows="4" required placeholder="Escriba los detalles de su trámite, municipio o empresa..." class="w-full rounded-lg border-slate-200 bg-slate-50 p-3 border text-xs focus:outline-none focus:border-emerald-500 focus:bg-white transition"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3.5 rounded-lg shadow-md transition text-xs uppercase tracking-wider">Enviar Formulario Oficial</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Widget del Asistente de IA (Burbuja Flotante) -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <button onclick="toggleChat()" class="bg-slate-900 text-white p-4 rounded-full shadow-2xl hover:bg-slate-800 transition-all transform hover:scale-105 flex items-center justify-center border border-slate-700/50">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
+            </svg>
+        </button>
+        <div id="chat-window" class="hidden absolute bottom-16 right-0 w-80 bg-white border border-slate-200 rounded-2xl shadow-2xl overflow-hidden transition-all">
+            <div class="bg-slate-900 text-white p-4 font-bold text-xs flex justify-between items-center border-b border-slate-800">
+                <span class="flex items-center gap-2"><span class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></span>Asistente Técnico BTK</span>
+                <button onclick="toggleChat()" class="text-slate-400 hover:text-white">&times;</button>
+            </div>
+            <div class="p-4 h-52 overflow-y-auto text-xs space-y-3 bg-slate-50/50" id="chat-box">
+                <p class="bg-white border border-slate-200/80 p-3 rounded-xl text-slate-700 shadow-sm leading-relaxed">Bienvenido al asistente técnico automático de Bioteknos. Puedo resolver dudas inmediatas sobre regulaciones ambientales locales o recepción de documentos. ¿En qué puedo apoyarle hoy?</p>
+            </div>
+            <div class="p-3 border-t bg-white flex items-center gap-2">
+                <input type="text" id="chat-input" placeholder="Pregunte por planes de manejo, MIA, PMA o clausuras..." class="w-full text-xs p-2.5 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-emerald-500 focus:bg-white transition" onkeypress="if(event.key === 'Enter') sendChat()">
+                <button onclick="sendChat()" class="bg-emerald-600 hover:bg-emerald-500 text-white p-2.5 rounded-lg text-xs font-bold transition">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts Corregidos -->
+    <script>
+        function toggleChat() {
+            const w = document.getElementById('chat-window');
+            w.classList.toggle('hidden');
+        }
+
+        function sendChat() {
+            const input = document.getElementById('chat-input');
+            const box = document.getElementById('chat-box');
+            if(!input || !box || input.value.trim() === "") return;
+
+            // 1. Agregar mensaje del usuario al chat
+            box.innerHTML += `<div class="flex justify-end mb-3"><p class="bg-slate-900 text-slate-100 p-2.5 rounded-xl text-right max-w-[85%] font-medium shadow-sm">${input.value}</p></div>`;
+            
+            const userText = input.value.toLowerCase();
+            input.value = "";
+            box.scrollTop = box.scrollHeight;
+
+            // 2. Procesar respuesta inteligente automatizada
+            setTimeout(() => {
+                let reply = "Entendido. Para dar un seguimiento formal a folios, cotizar estudios específicos o agendar una revisión, le sugerimos enviar su solicitud mediante el Formulario Oficial de contacto o haciendo clic en nuestro enlace directo de WhatsApp.";
+                
+                // A. Residuos y Planes de Manejo (RSU, RME, RP)
+                if(userText.includes("residuos") || userText.includes("plan de manejo") || userText.includes("manejo") || userText.includes("rme") || userText.includes("rsu")) {
+                    reply = `En el caso de los planes de manejo, depende del tipo de residuos que quieras manejar. Los residuos municipales requieren trámites distintos a los estatales y los federales. <br><br>
+                    <strong>Guía rápida de competencia:</strong><br>
+                    • <strong>RSU (Urbanos):</strong> Basura doméstica y comercial general. Competencia <strong>Municipal</strong>.<br>
+                    • <strong>RME (Manejo Especial):</strong> Desechos de procesos industriales o comerciales que sumen un <strong>peso mínimo de 400 kg al año</strong>. Competencia <strong>Estatal (Veracruz)</strong>.<br>
+                    • <strong>RP (Peligrosos):</strong> Aceites, solventes, químicos (CRETIB). Competencia <strong>Federal</strong>.<br><br>
+                    ⚠️ <em>Nota técnica:</em> Si tu empresa genera RME (más de 400kg/año), es obligatorio y altamente recomendable un <strong>Plan de Manejo con Bitácoras de Control</strong> para evitar sanciones en futuras inspecciones.`;
+                } 
+                // B. Manifestación de Impacto Ambiental (MIA)
+                else if(userText.includes("mia") || userText.includes("impacto ambiental") || userText.includes("obra")) {
+                    reply = `La <strong>Manifestación de Impacto Ambiental (MIA)</strong> es un instrumento preventivo. Por ley, <strong>las MIA se deben tramitar y autorizar SIEMPRE antes del inicio de la obra o actividad</strong>.<br><br>
+                    Iniciar trabajos de nivelación, excavación o construcción sin resolutivo de impacto ambiental es causa directa de sanciones graves y paros de obra. Si estás planeando un desarrollo, evaluemos el sitio de inmediato para ingresar el proyecto a tiempo.`;
+                } 
+                // C. Clausuras, Multas y PMA
+                else if(userText.includes("clausura") || userText.includes("multa") || userText.includes("pma") || userText.includes("procuraduría")) {
+                    reply = `¿Tienes una orden de inspección, multa o clausura por parte de la <strong>PMA (Procuraduría Estatal de Medio Ambiente)</strong>?<br><br>
+                    <strong>Cómo lo resolvemos:</strong><br>
+                    1. Analizamos de inmediato el acta de inspección y los términos del emplazamiento.<br>
+                    2. Desarrollamos las medidas técnico-correctivas de urgencia (planes de manejo, licencias pendientes, acondicionamiento de áreas).<br>
+                    3. Armamos el expediente técnico para comparecer ante la autoridad, mitigar el monto de la multa y gestionar el **levantamiento de sellos de clausura**.<br><br>
+                    <em>El tiempo es crítico en estos procesos. Comunícate directamente por WhatsApp para atención prioritaria de emergencia.</em>`;
+                }
+                // D. Folios, Recibos y Estatus
+                else if(userText.includes("folio") || userText.includes("estatus") || userText.includes("recibo")) {
+                    reply = `Por seguridad y confidencialidad, el estatus de los folios gubernamentales se valida de forma interna. Si ya es cliente y cuenta con su número de folio, compártalo directamente por nuestro WhatsApp adjuntando sus datos para recibir el estatus de sus documentos y recibos correspondientes.`;
+                }
+                // E. Reglamentos Municipales
+                else if(userText.includes("reglamento") || userText.includes("limpia")) {
+                    reply = `Contamos con experiencia técnica y jurídica en la estructuración, fundamentación y redacción de Reglamentos Municipales de Ecología y Limpia Pública adaptados a la legislación vigente de Veracruz. Si representa a una administración local, escríbanos para coordinar una propuesta técnica.`;
+                } else if(userText.includes("qgis") || userText.includes("mapa") || userText.includes("sig")) {
+                    reply = `Desarrollamos cartografía digital avanzada, delimitación de cuencas y mapas de riesgo utilizando QGIS y nubes de puntos de alta densidad. Puede ver las jurisdicciones cubiertas en el mapa interactivo de la sección superior de la página.`;
+                }
+
+                // 3. Renderizar respuesta del bot
+                box.innerHTML += `<div class="flex justify-start mb-3"><p class="bg-emerald-50 border border-emerald-200 text-slate-800 p-2.5 rounded-xl max-w-[85%] shadow-sm leading-relaxed">${reply}</p></div>`;
+                box.scrollTop = box.scrollHeight;
+            }, 800);
+        }
+    </script>
+</body>
+</html>
